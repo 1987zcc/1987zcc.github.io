@@ -48229,5 +48229,28 @@
     "type5money": "10",
     "type6num": "14121679",
     "type6money": "5"
+  },
+  {
+    "id": 2154,
+    "code": "2026140",
+    "date": "2026-12-06(日)",
+    "week": "日",
+    "red": "01,06,07,10,12,18",
+    "blue": "02",
+    "sales": "433581256",
+    "poolmoney": "1202681238",
+    "content": "天津1注，山东2注，河南1注，广西1注，四川1注，贵州1注，共7注。",
+    "type1num": "7",
+    "type1money": "8279442",
+    "type2num": "162",
+    "type2money": "177130",
+    "type3num": "1820",
+    "type3money": "3000",
+    "type4num": "95062",
+    "type4money": "200",
+    "type5num": "1654006",
+    "type5money": "10",
+    "type6num": "11332374",
+    "type6money": "5"
   }
 ]
